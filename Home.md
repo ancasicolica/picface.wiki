@@ -14,6 +14,6 @@ Download the latest MSI Installer file from the Downloads page and follow the in
  * All read contacts are found in the "Contacts" tab. 
  * The log of ExifTool is found in the "Log" tab. If you have any problems saving data, this log data is a good debugging source in your trouble ticket.
 
-= Some nice things to know = 
+# Some nice things to know 
  * Picasa is always considered as master. If a face has not the same name in Picasa and XMP, the data from Picasa will overwrite the XMP data.
  * Some older versions of Picasa did not write the face information in the .picasa.ini file. In this case *no face information can be read from Picasa*. You have to reset the face information in Picasa and tag the faces again, otherwise PicFace won't be able to read any Picasa Information.
