@@ -1,11 +1,11 @@
-# A little help for a self explaining tool (at least so far...)
+** A little help for a self explaining tool (at least so far...)**
 
-= Installation =
+# Installation
 
 Download the latest MSI Installer file from the Downloads page and follow the instructions.
 
 
-= Using PicFace =
+# Using PicFace
 
  * After starting the tool, select a folder with pictures in it using either the menu bar ("File"...) or the button "Change Directory").
  * On the left you see all files having face information, either read from Picasa or ExifTool (XMP data). The files marked with (`*`) are not up to date and would be changed when pressing the button "Save Data".
